@@ -1,0 +1,1 @@
+This folder contains all the question solutions I worked out or gathered from leetcode
