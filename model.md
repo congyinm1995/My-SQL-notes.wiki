@@ -1,7 +1,7 @@
 # Question
 # Notes and answers
 ## Problem translation
-## Attention 
+## Notes and attention 
 ## Answers
 ### method 1
 ### method 2
