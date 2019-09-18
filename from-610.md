@@ -40,3 +40,13 @@ similar to 612
 one note-- how to use abs()
 
 [MySQL ABS() Function](https://www.w3schools.com/sql/func_mysql_abs.asp)
+
+
+614. Second Degree Follower
+
+**This one is awful and hard to pass the test case!**
+
+1. case1---the records of follower and followee can be **repetitive!**  like B C B C twice
+**---need to join distinct records**
+2. case2---the letter of followee and follower can be different... lower case or uppercase..
+**can only left join on follower =followee and group by follower**.. awful
