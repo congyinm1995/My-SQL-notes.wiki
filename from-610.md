@@ -59,6 +59,8 @@ https://www.tutorialspoint.com/How-can-we-extract-the-Year-and-Month-from-a-date
 **supplement material**
 **date_format()**
 
+[MySQL DATE_FORMAT() Function](https://www.w3schools.com/sql/func_mysql_date_format.asp)
+
 [How can we extract the Year and Month from a date in MySQL?](https://www.tutorialspoint.com/How-can-we-extract-the-Year-and-Month-from-a-date-in-MySQL)
 
 1.step1 calculate the average salary of different department in different month
@@ -103,6 +105,5 @@ from salary
 group by  date_format(pay_date,'%Y-%m') ) t2
 
 on t1.month =t2.month
-
 
 
