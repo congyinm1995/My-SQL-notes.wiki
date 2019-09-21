@@ -110,3 +110,14 @@ on t1.month =t2.month
 1084. Sales Analysis III
 
 not between and ---不是在between和and里面的，一种用法
+
+**另外一个方式 code比较简洁**
+
+
+select a.product_id, product_name
+from Sales a
+join Product b
+on a.product_id = b.product_id
+group by a.product_id
+having max(sale_date) <= '2019-03-31'
+  and min(sale_date) >= '2019-01-01'
