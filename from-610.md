@@ -107,3 +107,6 @@ group by  date_format(pay_date,'%Y-%m') ) t2
 on t1.month =t2.month
 
 
+1084. Sales Analysis III
+
+not between and ---不是在between和and里面的，一种用法
