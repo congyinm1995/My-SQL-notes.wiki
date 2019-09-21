@@ -113,11 +113,15 @@ not between and ---不是在between和and里面的，一种用法
 
 **另外一个方式 code比较简洁**
 
+最大最小直接搞出来了
 
 select a.product_id, product_name
 from Sales a
 join Product b
 on a.product_id = b.product_id
 group by a.product_id
-having max(sale_date) <= '2019-03-31'
-  and min(sale_date) >= '2019-01-01'
+**having max(sale_date)** <= '2019-03-31'
+  **and min(sale_date)** >= '2019-01-01'
+
+
+1097. Game Play Analysis V
