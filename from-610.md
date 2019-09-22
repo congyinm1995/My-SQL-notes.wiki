@@ -125,3 +125,30 @@ group by a.product_id
 
 
 1097. Game Play Analysis V
+
+
+
+
+**1. union**
+**2. select ' ' as**
+**3.left join using !**
+
+
+
+select spend_date,platform,ifnull(sum(amount),0) as total_amount,
+count(user_id) as total_users
+from
+**(select distinct spend_date,'mobile' as platform from Spending**
+**union**
+**select distinct spend_date,'desktop' as platform from Spending**
+**union**
+**select distinct spend_date,'both' as platform from Spending) t1**
+left join 
+(select 
+user_id,spend_date,
+(case when count(platform) != 2 then platform else 'both' end) as platform,
+sum(amount) as amount
+from Spending
+group by spend_date,user_id ) t2
+**using (spend_date,platform)**
+group by spend_date,platform
