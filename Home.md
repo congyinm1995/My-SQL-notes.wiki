@@ -11,3 +11,4 @@ Fast learn some basic knowledge about sql
 
 [w3school SQL Tutorial](https://www.w3schools.com/sql/default.asp)
 
+[Hive学习之路 （十六）Hive分析窗口函数(四) LAG、LEAD、FIRST_VALUE和LAST_VALUE](https://www.cnblogs.com/qingyunzong/p/8798606.html)
