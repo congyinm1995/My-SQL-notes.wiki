@@ -16,3 +16,10 @@ Fast learn some basic knowledge about sql
 **window function**
 
 http://www.mysqltutorial.org/mysql-window-functions/
+
+hive中统计用户连续交易的总额、连续登陆天数、连续登陆开始和结束时间、间隔天数
+https://blog.csdn.net/lz6363/article/details/87209532
+
+
+sql server 统计连续 请假 超过N天的问题
+https://github.com/congyinm1995/My-SQL-notes/wiki/Home/_edit
