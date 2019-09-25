@@ -23,3 +23,6 @@ https://blog.csdn.net/lz6363/article/details/87209532
 
 sql server 统计连续 请假 超过N天的问题
 https://github.com/congyinm1995/My-SQL-notes/wiki/Home/_edit
+
+hive--lag和lead 分析函数
+https://blog.csdn.net/qq_34941023/article/details/52590176
