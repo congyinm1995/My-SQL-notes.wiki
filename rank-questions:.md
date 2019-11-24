@@ -43,7 +43,7 @@ group by a.book_id
 having **ifnull(sum(b.quantity),0)** < 10
 
 
-average ignore
+avg ignore ---- **use avg please!!!!**
 
 case when else
 
