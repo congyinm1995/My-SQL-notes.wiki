@@ -13,7 +13,9 @@ DENSE_RANK() OVER (keep the same rank)
 select player_id,event_date,sum(games_played) over(partition by player_id order by event_date asc) as games_played_so_far
 from Activity
 
+**where**
 
+if we use where in join (even the left join), the where clause will take effect after joined or merged table and will remove the rows we needed if we don't pay attention to it.
 
 datediff(event_date,first_day) (should put the latter date before the previous date)
 
