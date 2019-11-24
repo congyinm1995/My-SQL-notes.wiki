@@ -23,7 +23,25 @@ datediff(event_date,first_day) (should put the latter date before the previous d
 union all the union !!!
 
 count(null) ==0
-sum(null) =0 
+**sum(null) !=0  nononon!!!!**
+**sum(null) actually returns nothing**
+keep in mind
+
+select a.book_id,name
+from 
+(select book_id,name 
+from Books
+where available_from < date_add('2019-06-23',interval -1 month)) a
+left join 
+(select book_id,quantity
+ from Orders
+ where dispatch_date > date_add('2019-06-23',interval -1 year)) b
+ on a.book_id =b.book_id
+group by a.book_id
+
+having **ifnull(sum(b.quantity),0)** < 10
+
+
 average ignore
 
 case when else
