@@ -18,3 +18,16 @@ from Activity
 datediff(event_date,first_day) (should put the latter date before the previous date)
 
 **cannot use limit in subquery!!!**
+
+
+union all the union !!!
+
+count(null) ==0
+sum(null) =0 
+average ignore
+
+case when else
+
+pow(,2)
+sqrt
+round()
