@@ -24,6 +24,7 @@ union all the union !!!
 
 count(null) ==0
 **sum(null) !=0  nononon!!!!**
+SUM can be used with numeric columns only. **Null values are ignored.** if only null nothing will return
 **sum(null) actually returns nothing**
 keep in mind
 
