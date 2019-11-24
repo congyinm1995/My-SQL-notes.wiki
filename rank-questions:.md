@@ -31,3 +31,16 @@ case when else
 pow(,2)
 sqrt
 round()
+
+
+
+select
+case when id % 2 = 0 then id - 1 
+     when id % 2 != 0 and id != (Select max(id) from seat) then id + 1 
+     else id end as id, student
+from seat
+order by id asc
+
+% mod in sql
+select max(id) from seat we can write sub query in case when
+
