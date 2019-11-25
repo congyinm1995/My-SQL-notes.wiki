@@ -65,3 +65,8 @@ order by id asc
 % mod in sql
 select max(id) from seat we can write sub query in case when
 
+
+
+**date** 
+
+date_format https://www.w3schools.com/sql/func_mysql_date_format.asp
