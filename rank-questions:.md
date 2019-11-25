@@ -70,3 +70,15 @@ select max(id) from seat we can write sub query in case when
 **date** 
 
 date_format https://www.w3schools.com/sql/func_mysql_date_format.asp
+
+**we can only use top 1 in mysql server**
+**not limit**
+
+select 
+**top 1** person_name
+from 
+(select person_name,
+sum(weight)over (order by turn) as sum_weight
+from Queue) temp
+where sum_weight<= 1000
+order by sum_weight desc
