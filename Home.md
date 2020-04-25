@@ -26,3 +26,7 @@ https://github.com/congyinm1995/My-SQL-notes/wiki/Home/_edit
 
 hive--lag和lead 分析函数
 https://blog.csdn.net/qq_34941023/article/details/52590176
+
+
+列转行 & 行转列 
+https://www.cnblogs.com/ajianbeyourself/p/9639598.html
