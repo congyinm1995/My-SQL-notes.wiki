@@ -29,4 +29,9 @@ https://blog.csdn.net/qq_34941023/article/details/52590176
 
 
 列转行 & 行转列 
-https://www.cnblogs.com/ajianbeyourself/p/9639598.html
+https://www.cnblogs.com/ajianbeyourself/p/9639598.html、
+
+
+sql 去重的方式
+
+https://www.cnblogs.com/xianz666/p/12106328.html
